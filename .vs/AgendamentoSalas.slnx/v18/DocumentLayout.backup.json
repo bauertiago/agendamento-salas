@@ -1,0 +1,141 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tiago\\OneDrive\\Documentos\\Cervantes\\AgendamentoSalas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A75DA960-FAD3-11FA-B459-2E86E93DD3E4}|AgendamentoSalas\\AgendamentoSalas.csproj|c:\\users\\tiago\\onedrive\\documentos\\cervantes\\agendamentosalas\\agendamentosalas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A75DA960-FAD3-11FA-B459-2E86E93DD3E4}|AgendamentoSalas\\AgendamentoSalas.csproj|solutionrelative:agendamentosalas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A75DA960-FAD3-11FA-B459-2E86E93DD3E4}|AgendamentoSalas\\AgendamentoSalas.csproj|C:\\Users\\tiago\\OneDrive\\Documentos\\Cervantes\\AgendamentoSalas\\agendamentosalas\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A75DA960-FAD3-11FA-B459-2E86E93DD3E4}|AgendamentoSalas\\AgendamentoSalas.csproj|solutionrelative:agendamentosalas\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A75DA960-FAD3-11FA-B459-2E86E93DD3E4}|AgendamentoSalas\\AgendamentoSalas.csproj|c:\\users\\tiago\\onedrive\\documentos\\cervantes\\agendamentosalas\\agendamentosalas\\database\\script.sql||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A75DA960-FAD3-11FA-B459-2E86E93DD3E4}|AgendamentoSalas\\AgendamentoSalas.csproj|solutionrelative:agendamentosalas\\database\\script.sql||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A75DA960-FAD3-11FA-B459-2E86E93DD3E4}|AgendamentoSalas\\AgendamentoSalas.csproj|c:\\users\\tiago\\onedrive\\documentos\\cervantes\\agendamentosalas\\agendamentosalas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A75DA960-FAD3-11FA-B459-2E86E93DD3E4}|AgendamentoSalas\\AgendamentoSalas.csproj|solutionrelative:agendamentosalas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC17D5B9-6093-4128-B6A4-48BFA256C3C6}|AgendamentoSalas\\AgendamentoSalas.csproj|C:\\Users\\tiago\\OneDrive\\Documentos\\Cervantes\\AgendamentoSalas\\agendamentosalas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EC17D5B9-6093-4128-B6A4-48BFA256C3C6}|AgendamentoSalas\\AgendamentoSalas.csproj|solutionrelative:agendamentosalas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A75DA960-FAD3-11FA-B459-2E86E93DD3E4}|AgendamentoSalas\\AgendamentoSalas.csproj|c:\\users\\tiago\\onedrive\\documentos\\cervantes\\agendamentosalas\\agendamentosalas\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A75DA960-FAD3-11FA-B459-2E86E93DD3E4}|AgendamentoSalas\\AgendamentoSalas.csproj|solutionrelative:agendamentosalas\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC17D5B9-6093-4128-B6A4-48BFA256C3C6}|AgendamentoSalas\\AgendamentoSalas.csproj|C:\\Users\\tiago\\OneDrive\\Documentos\\Cervantes\\AgendamentoSalas\\agendamentosalas\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EC17D5B9-6093-4128-B6A4-48BFA256C3C6}|AgendamentoSalas\\AgendamentoSalas.csproj|solutionrelative:agendamentosalas\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\tiago\\OneDrive\\Documentos\\Cervantes\\AgendamentoSalas\\AgendamentoSalas\\Form1.cs",
+              "RelativeDocumentMoniker": "AgendamentoSalas\\Form1.cs",
+              "ToolTip": "C:\\Users\\tiago\\OneDrive\\Documentos\\Cervantes\\AgendamentoSalas\\AgendamentoSalas\\Form1.cs",
+              "RelativeToolTip": "AgendamentoSalas\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T18:37:11.219Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\tiago\\OneDrive\\Documentos\\Cervantes\\AgendamentoSalas\\AgendamentoSalas\\Form2.cs",
+              "RelativeDocumentMoniker": "AgendamentoSalas\\Form2.cs",
+              "ToolTip": "C:\\Users\\tiago\\OneDrive\\Documentos\\Cervantes\\AgendamentoSalas\\AgendamentoSalas\\Form2.cs",
+              "RelativeToolTip": "AgendamentoSalas\\Form2.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T19:33:14.364Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "script.sql",
+              "DocumentMoniker": "C:\\Users\\tiago\\OneDrive\\Documentos\\Cervantes\\AgendamentoSalas\\AgendamentoSalas\\database\\script.sql",
+              "RelativeDocumentMoniker": "AgendamentoSalas\\database\\script.sql",
+              "ToolTip": "C:\\Users\\tiago\\OneDrive\\Documentos\\Cervantes\\AgendamentoSalas\\AgendamentoSalas\\database\\script.sql",
+              "RelativeToolTip": "AgendamentoSalas\\database\\script.sql",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAAEoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-03-25T18:21:04.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\tiago\\OneDrive\\Documentos\\Cervantes\\AgendamentoSalas\\AgendamentoSalas\\Form1.cs",
+              "RelativeDocumentMoniker": "AgendamentoSalas\\Form1.cs",
+              "ToolTip": "C:\\Users\\tiago\\OneDrive\\Documentos\\Cervantes\\AgendamentoSalas\\AgendamentoSalas\\Form1.cs [Projeto]",
+              "RelativeToolTip": "AgendamentoSalas\\Form1.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T17:34:19.54Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form2.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\tiago\\OneDrive\\Documentos\\Cervantes\\AgendamentoSalas\\AgendamentoSalas\\Form2.cs",
+              "RelativeDocumentMoniker": "AgendamentoSalas\\Form2.cs",
+              "ToolTip": "C:\\Users\\tiago\\OneDrive\\Documentos\\Cervantes\\AgendamentoSalas\\AgendamentoSalas\\Form2.cs [Projeto]",
+              "RelativeToolTip": "AgendamentoSalas\\Form2.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T14:29:44.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form2.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\tiago\\OneDrive\\Documentos\\Cervantes\\AgendamentoSalas\\AgendamentoSalas\\Form2.cs",
+              "RelativeDocumentMoniker": "AgendamentoSalas\\Form2.cs",
+              "ToolTip": "C:\\Users\\tiago\\OneDrive\\Documentos\\Cervantes\\AgendamentoSalas\\AgendamentoSalas\\Form2.cs [Projeto]",
+              "RelativeToolTip": "AgendamentoSalas\\Form2.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T20:01:24.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\tiago\\OneDrive\\Documentos\\Cervantes\\AgendamentoSalas\\AgendamentoSalas\\Form1.cs",
+              "RelativeDocumentMoniker": "AgendamentoSalas\\Form1.cs",
+              "ToolTip": "C:\\Users\\tiago\\OneDrive\\Documentos\\Cervantes\\AgendamentoSalas\\AgendamentoSalas\\Form1.cs [Projeto]",
+              "RelativeToolTip": "AgendamentoSalas\\Form1.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T19:59:16.066Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
